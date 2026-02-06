@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+    <body>
+        <div class="card">
+            <img 
+              class="profile-img"
+              src="My Photo.jpg" 
+              alt="Chibuike's photograph">
+            <div>
+              <h3> Chibuike Kalu</h3>
+              <p class="italics">Frontend Developer</p>
+              <h4>Port Harcourt, Nigeria</h4>
+            </div>
+        </div>
+    </body>
+</html>
